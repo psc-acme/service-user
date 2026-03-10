@@ -1,0 +1,36 @@
+{
+    "name": "psc-acme/service-user",
+    "description": "Package service-user for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ServiceUser\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/uid": "^7.0",
+        "league/flysystem": "^3.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan-symfony": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
